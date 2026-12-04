@@ -42,15 +42,15 @@ window.addEventListener("load", function() {
     document.querySelector("#mute").addEventListener("click", function() {
         if (video.muted) {
             video.muted = false;
-            this.innerHTML = "Mute";
+            document.querySelector("#mute").innerHTML = "Mute";
         } else {
             video.muted = true;
-            this.innerHTML = "Unmute";
+            document.querySelector("#mute").innerHTML = "Unmute";
         }
     });
 
-    document.querySelector("#slider").addEventListener("input", function(e) {
-        video.volume = e.target.value / 100;
+    document.querySelector("#slider").addEventListener("input", function() {
+        video.volume = document.querySelector("#slider").value / 100;
         document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
     });
 
