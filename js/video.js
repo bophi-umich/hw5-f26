@@ -1,5 +1,8 @@
 var video;
 
+video.volume = 1;
+document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
+
 window.addEventListener("load", function() {
     console.log("Good job opening the window");
 
